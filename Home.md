@@ -1,2 +1,2 @@
 
-# Welcome to the Havruta wiki!
+# Havruta = Engineering for Community 
