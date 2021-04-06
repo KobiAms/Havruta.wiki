@@ -1,9 +1,9 @@
-*Zohar Kedem - zohar218
+* Zohar Kedem - zohar218
 
-*Kobi Amsalem - KobiAms
+* Kobi Amsalem - KobiAms
 
-*Oded ben simon - Oded-bs
+* Oded ben simon - Oded-bs
 
-*Alice amos - AliceAmos
+* Alice amos - AliceAmos
 
-*Ben sagir - BenSagir
+* Ben sagir - BenSagir
