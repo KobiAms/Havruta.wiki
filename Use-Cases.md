@@ -1,0 +1,1 @@
+![](https://github.com/KobiAms/Havruta/blob/master/POWERPNT_6qv5z5GLwX.png?raw=true)
