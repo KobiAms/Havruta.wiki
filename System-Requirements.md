@@ -1,6 +1,14 @@
+| ID  | Requirement Description | Functional/Non-Functional |
+| --- | ------------- | --------------------------|
+|  A1 | For any registered user the system will save unique id / password | Functional | 
+|  A1 | For any registered user the system will save unique id / password | Functional | 
+|  A1 | For any registered user the system will save unique id / password | Functional | 
+|  A1 | For any registered user the system will save unique id / password | Functional | 
+|  A1 | For any registered user the system will save unique id / password | Functional | 
+
 
 Functional requirements:
-1.	For any registered user the system will save unique id / password.
+1.	
 2.	Staff members can block and delete users.
 3.	The user can get specific useful information of LGTB and Judaism in click from any place in the app.
 4.	The users can chat to each other directly or in groups.
