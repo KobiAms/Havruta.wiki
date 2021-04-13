@@ -5,6 +5,6 @@
 ### [`Planning`]()
 - [Use Cases Diagram](Use-Cases)
 - [Requirements](System-Requirements)
-- [Use Cases](main-Usecase-Template)
+- [Use Cases Template](main-Usecase-Template)
 - [Software Design Specification](SRS)
 ---
