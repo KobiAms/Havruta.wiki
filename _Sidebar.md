@@ -1,8 +1,10 @@
-## About the association:
-
-Association "Havruta" appeals to an audience of religious gays
-The purpose of the association to gather between the friends of that community and to create supportive environment
-
-## About the project:
-
-To create a platform that will allow the community friends to communicate,to consutme contents about News,Judism and more.
+### [`Home`]()
+- [Home](Home)
+- [Team Members](Team-Members)
+---
+### [`Planning`]()
+- [Use Cases Diagram](Use-Cases)
+- [Requirements](System-Requirements)
+- [Use Cases](main-Usecase-Template)
+- [Software Design Specification](SRS)
+---
