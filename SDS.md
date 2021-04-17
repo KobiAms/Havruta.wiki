@@ -18,6 +18,9 @@ in that document we are going to describe the architecture of our application. t
 ---
 # Risk Assessment:
 ---
+# CRC cards:  
+
+---
 # Initial Test Planing  
 
  * Accessing the application from different mobile phones.  
