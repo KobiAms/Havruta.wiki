@@ -15,4 +15,9 @@ in that document we are going to describe the architecture of our application. t
 
  * Accessing the application from different mobile phones.  
  * Build prototype sketch and present it to the client.  
- * Check the reliability of the chat
+ * Check the reliability of the chat.
+ * Check that unregistered users cannot comment or like posts.
+ * Add new posts to the website data-base and make sure that the application refreshes according to it.
+ * Check all different chat types (private , groups).
+ * Check that Only reporters can comment in the Reporters Chat.
+ * Check that all the admin functions are workin properly (banning people, removing comments).
