@@ -13,6 +13,8 @@ in that document we are going to describe the architecture of our application. t
 
 ![](https://i.imgur.com/TPlHFhB.png)
 ---
+#Risk Assasment:
+---
 # Initial Test Planing  
 
  * Accessing the application from different mobile phones.  
