@@ -12,8 +12,11 @@ in that document we are going to describe the architecture of our application. t
 ### Deployment Diagrams:  
 
 ![](https://i.imgur.com/TPlHFhB.png)
+
+### Class Diagram:  
+  
 ---
-#Risk Assasment:
+# Risk Assessment:
 ---
 # Initial Test Planing  
 
