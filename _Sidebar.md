@@ -6,5 +6,5 @@
 - [Use Cases Diagram](Use-Cases)
 - [Requirements](System-Requirements)
 - [Use Cases Template](main-Usecase-Template)
-- [Software Design Specification](SRS)
+- [Software Design Specification](SDS)
 ---
