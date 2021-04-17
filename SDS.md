@@ -6,9 +6,11 @@ in that document we are going to describe the architecture of our application. t
  * Plannin the system correctly and in the most efficient way.
  * To show how our system going to work with UML Diagrams.
  * Understand the needs of our system.
+ * Realizing preparation and turn the plans into code.
 ---
 # UML Modeling
-* Deployment Diagrams
+### Deployment Diagrams:  
+
 ![](https://i.imgur.com/TPlHFhB.png)
 ---
 # Initial Test Planing  
