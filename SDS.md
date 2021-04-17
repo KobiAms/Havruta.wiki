@@ -1,4 +1,12 @@
---
+# Introduction Document Goals:
+in that document we are going to describe the architecture of our application. that documnet going to help us to better understand the needs of our system and to plan how were gonna build the required system.
+---
+#Main Goals:
+ * Preparation of the code and classes based on our use cases.
+ * Plannin the system correctly and in the most efficient way.
+ * To show how our system going to work with UML Diagrams.
+ * Understand the needs of our system.
+---
 # UML Modeling
 * Deployment Diagrams
 ![](https://i.imgur.com/TPlHFhB.png)
