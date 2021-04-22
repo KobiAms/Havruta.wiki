@@ -18,7 +18,17 @@ in that document we are going to describe the architecture of our application. t
 ![](https://i.imgur.com/TXxJZAO.png) 
   
 ---
-# Risk Assessment:
+# Risk Assessment:  
+
+| Risk | Brief Description | Risk Level |
+| --- | ------------- | --------------------------|
+|  |  | | 
+|  |  | | 
+|  |  | | 
+|  |  | | 
+|  |  | | 
+
+
 ---
 # CRC cards:  
 
