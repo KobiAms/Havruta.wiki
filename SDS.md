@@ -14,6 +14,8 @@ in that document we are going to describe the architecture of our application. t
 ![](https://i.imgur.com/TPlHFhB.png)
 
 ### Class Diagram:  
+
+![](https://i.imgur.com/TXxJZAO.png) 
   
 ---
 # Risk Assessment:
