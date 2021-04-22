@@ -27,11 +27,13 @@ in that document we are going to describe the architecture of our application. t
 
 | Risk | Brief Description | Risk Level |
 | --- | ------------- | --------------------------|
-|  |  | | 
-|  |  | | 
-|  |  | | 
-|  |  | | 
-|  |  | | 
+| UI/UX | easy & simple use of the application | medium  | 
+| Time limit | Complete all the requested features in Time | high | 
+| Programing language | Develop group isn't familier with work environment| high | 
+| Security | because we have sensetive information we need a secrured servers | high | 
+| Syncing data speed | Retrieve data from both servers (App,Website) need to be fast | medium | 
+| App DB | using firebase may cost money after reaching the limit of traffic | low |
+| Website DB | Pulling existing articles from the Website server | high |
 
 
 ---
