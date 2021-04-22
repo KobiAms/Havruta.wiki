@@ -30,9 +30,6 @@ in that document we are going to describe the architecture of our application. t
 
 
 ---
-# CRC cards:  
-
----
 # Initial Test Planing  
 
  * Accessing the application from different mobile phones.  
